@@ -1,0 +1,68 @@
+/* ---------------------------------------------------------------------
+   Design tokens
+   Palette: warm paper ground, moss/pine primary (grounding, growth),
+   with a small botanical accent family used per detected emotion.
+   Deliberately not the cream+terracotta or dark+neon defaults —
+   cooler paper, mossier primary, serif+mono pairing.
+--------------------------------------------------------------------- */
+:root {
+  --paper: #f5f2ed;
+  --paper-raised: #ffffff;
+  --ink: #2b2a28;
+  --ink-soft: #6b6559;
+  --line: #ddd5c7;
+
+  --primary: #4c6b58; /* neutral / brand — moss */
+  --primary-soft: #e4ebe4;
+
+  --gold: #c9a66b; /* anxious / stressed — warm ochre */
+  --gold-soft: #f4ecdb;
+
+  --blue: #6e86a6; /* sad — soft slate blue */
+  --blue-soft: #e7ecf2;
+
+  --lavender: #8b8aa0; /* tired — muted lavender-gray */
+  --lavender-soft: #ecebf1;
+
+  --leaf: #7fa06f; /* hopeful — brighter leaf green */
+  --leaf-soft: #eaf1e6;
+
+  --brick: #b65c4a; /* angry / crisis — muted brick, used sparingly */
+  --brick-soft: #f5e6e2;
+
+  --font-display: "Fraunces", "Iowan Old Style", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --radius: 14px;
+  --shadow-soft: 0 1px 2px rgba(43, 42, 40, 0.04), 0 8px 24px rgba(43, 42, 40, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
